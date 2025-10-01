@@ -1,0 +1,359 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: black;
+}
+
+.box{
+ width: 500px;
+ background: white;
+ border-radius: 12px;
+ text-align: center;
+ box-shadow: 2px 2px 95px -30px rgba(0, 0, 0, 0.65);
+height: 700px;
+}
+
+h1{
+    color: rgba(0, 0, 0, 0.7);
+    font-weight: bold;
+    font-size: 36px;
+    padding: 30px 0;
+}
+
+.content{
+    padding: 0 30px;
+}
+
+.input{
+    background: white;
+    box-shadow: 0px 0px 95px -30px rgba(0, 0, 0, 0.15);
+    border-radius: 12px;
+   padding: 9px;
+   margin-bottom: 10px;
+}
+
+.input label{
+    display: block;
+    font-size: 20px;
+    font-weight: 600;
+    color: black;
+    margin-bottom: 10px;
+    margin-top: 5.5px;
+    
+}
+
+.input input{
+    border: none;
+    outline: none;
+    border-bottom: 1px solid rgb(109, 109, 215);
+    width: 40%;
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.containerHW {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    background: white;
+    box-shadow: 0px 0px 95px -30px rgba(0, 0, 0, 0.54);
+    border-radius: 12px;
+    padding: 10px;
+    margin-bottom: 50px;
+}
+
+.inputW{
+     background: white;
+    box-shadow: 0px 0px 95px -30px rgba(0, 0, 0, 0.5);
+    border-radius: 12px;
+    padding: 10px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+   
+}
+
+.inputW label{
+    /* display: block; */
+    font-size: 18px;
+    font-weight: 600;
+    color: black;
+    margin-bottom: 30px;
+}
+
+.inputW input{
+    outline: none;
+    border: none;
+    border-bottom: 1px solid rgb(109, 109, 215);
+    width: 20%;
+    text-align: center;
+    font-size: 18px;
+    margin-left: 20px;
+}
+
+.inputH{
+     background: white;
+    box-shadow: 0px 0px 95px -30px rgba(0, 0, 0, 0.15);
+    border-radius: 12px;
+    padding: 10px;
+    /* margin-bottom: 20px; */
+    margin-top: 20px;
+}
+
+.inputH label{
+     /* display: block; */
+    font-size: 18px;
+    font-weight: 600;
+    color: black;
+    margin-bottom: 20px;
+}
+.inputH input{
+ outline: none;
+    border: none;
+    border-bottom: 1px solid rgb(109, 109, 215);
+    width: 20%;
+    text-align: center;
+    font-size: 18px;
+    margin-left: 20px;
+
+}
+
+button.calculate{
+    cursor: pointer;
+    color: white;
+    background: rgb(109, 109, 215);
+    font-size: 18px;
+    border-radius: 7px;
+    padding: 12px;
+    width: 100%;
+    outline: none;
+    border: none;
+    transition: all 0.5s;
+    margin-top: 20px;
+
+}
+button.calculate:hover{
+    background:blue ;
+}
+
+.result{
+    padding: 10px 20px;
+}
+
+.result p{
+    font-weight: 600;
+    font-size: 22px;
+    color: black;
+    margin-bottom: 15px;
+    margin-top:18px ;
+
+}
+
+.result #result{
+    font-size: 28px;
+    font-weight: 900;
+    color: rgb(62, 62, 228);
+    background-color: rgb(220, 202, 202);
+    display: inline-block;
+    padding: 10px;
+    border-radius: 55px;
+    margin-bottom: 25px;
+    margin-top:12px ;
+    
+}
+
+#comment{
+  color: rgb(62, 62, 228);
+  font-weight: 800;
+  
+}
+
+.comment{
+    display: none;
+    border: dashed 1px;
+    border-radius: 7px;
+    padding: 5px;
+}
+
+.gender{
+   display: flex;
+   justify-content: space-evenly;
+   align-items: center;
+   align-content: center;
+    background: white;
+    box-shadow: 0px 0px 95px -30px rgba(0, 0, 0, 0.15);
+    border-radius: 12px;
+   padding: 25px;
+   margin-bottom: 10px;
+}
+/* styling radio */
+.gender .container{
+    display: block;
+    position: relative;
+    padding-left: 35px;
+    margin-top: 7px;
+    cursor: pointer;
+    font-size: 22px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+
+}
+
+/* hide the browser's default radio button */
+.gender .container input{
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    margin:30px ;
+
+}
+
+.text{
+      font-size: 18px;
+      font-weight: 600;
+}
+
+/* Create a custom radio button */
+.checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 25px;
+    width: 25px;
+    background-color: #eee;
+    border-radius: 50%;
+}
+  
+  /* On mouse-over, add a grey background color */
+  .gender .container:hover input ~ .checkmark {
+    background-color: #ccc;
+  }
+  
+  /* When the radio button is checked, add a blue background */
+  .gender .container input:checked ~ .checkmark {
+    background-color: #2196F3;
+  }
+  
+  /* Create the indicator (the dot/circle - hidden when not checked) */
+  .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+  }
+  
+  /* Show the indicator (dot/circle) when checked */
+  .gender .container input:checked ~ .checkmark:after {
+    display: block;
+  }
+  
+  /* Style the indicator (dot/circle) */
+  .gender .container .checkmark:after {
+       top: 9px;
+      left: 9px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: white;
+  }
+  /* END Style for Radio */
+
+
+
+@media (max-width: 700px){
+    h1{
+        font-size: 30px;
+    }
+
+    .box {
+        width: 380px;
+    }
+   
+    .input label {
+
+        font-size: 18px;
+    }
+
+    .inputH label, .inputW label {
+        font-size: 14px;
+    }
+
+
+    .input input, .inputH input, .inputW input{
+        font-size: 24px;
+    }
+
+}
+
+/* The Modal (background) */
+.modal {
+   display: none;/* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  padding-top: 100px; /* Location of the box */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  /* background-color: rgb(0,0,0); Fallback color */
+  /* padding-top: 300px; */
+  /* margin-top: 10px; */
+
+}
+
+/* Modal Content */
+.modal-content {
+  background-color: #dfbaba;
+  margin: auto;
+  padding: 10px;
+  border: 1px solid #dfbaba;
+  width: 600px;
+  border-radius: 10px;
+    height: 50px;
+
+}
+
+#modalText {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  /* padding: 8px; */
+  /* padding-right: 5px; */
+  font-size: 18px;
+  color: rgba(16, 15, 15, 0.77);
+  margin-top: -25px;
+}
+
+.modal-wrong {
+border: 2px solid red;
+
+}
+
+.modal-correct {
+  border: 2px solid green;
+  }
+
+/* The Close Button */
+.close {
+  color: #1d1b1b;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-left: 550px;
+}
+
+.close:hover {
+  color: #d41111; 
+}
